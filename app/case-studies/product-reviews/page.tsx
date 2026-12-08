@@ -184,7 +184,7 @@ export default function ProductReviewsCaseStudy() {
             </p>
             <div className="flex flex-wrap gap-6 pt-6 border-t border-border">
               {[
-                { label: "Role", value: "Product Designer" },
+                { label: "Role", value: "UX Designer" },
                 { label: "Company", value: "American Eagle Outfitters" },
                 { label: "Platform", value: "iOS & Android" },
                 { label: "Tools", value: "Figma · Axure · Miro" },

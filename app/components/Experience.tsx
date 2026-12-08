@@ -11,7 +11,7 @@ const jobs: {
   skills: string; stat: string | null; statLabel: string | null; icon?: LucideIcon;
 }[] = [
   {
-    role: "Product Strategist",
+    role: "UX Strategist",
     company: "American Eagle Outfitters",
     years: "2023 – 2026",
     desc: "Lead strategist driving mobile commerce strategy for an app that represents 40% of digital revenue for a $5B+ retailer. Leveraged behavioral data, market analysis, and user research to identify high-impact opportunities across the full shopping funnel — browse to checkout — while contributing to A/B testing strategies that drove an estimated $20.35 million in annual revenue lift in 2025. Partnered cross-functionally through experimentation, accessibility best practices, and workshop-led discovery to shape scalable, user-centered product solutions aligned with revenue growth and retention goals.",
@@ -21,17 +21,17 @@ const jobs: {
     icon: TrendingUp,
   },
   {
-    role: "Product Designer",
+    role: "UX Designer",
     company: "American Eagle Outfitters",
     years: "2020 – 2023",
-    desc: "One of two product designers supporting mobile app development across key commerce surfaces, designing mobile-first flows, wireframes, and high-fidelity prototypes tailored to native iOS and Android patterns. Bridged web-to-mobile feature parity while introducing app-exclusive enhancements, collaborating cross-functionally within Agile sprints to balance business objectives, technical constraints, and customer experience.",
+    desc: "One of two UX designers supporting mobile app development across key commerce surfaces, designing mobile-first flows, wireframes, and high-fidelity prototypes tailored to native iOS and Android patterns. Bridged web-to-mobile feature parity while introducing app-exclusive enhancements, collaborating cross-functionally within Agile sprints to balance business objectives, technical constraints, and customer experience.",
     skills: "Mobile Design · E-commerce · UX · iOS/Android",
     stat: "40%",
     statLabel: "of AEO digital revenue",
     icon: BarChart2,
   },
   {
-    role: "Product Design Consultant",
+    role: "UX Design Consultant",
     company: "SDLC Partners LLC",
     years: "2018 – 2020",
     desc: "Design consultant leading end-to-end design — guiding projects from discovery through implementation via research, prototyping, stakeholder alignment, and usability testing to deliver user-centered solutions that met business objectives for a large healthcare client.",
@@ -40,10 +40,10 @@ const jobs: {
     statLabel: null,
   },
   {
-    role: "Product Designer",
+    role: "UX/UI Designer",
     company: "Learning Sciences International",
     years: "2016 – 2018",
-    desc: "Product Designer collaborating within an Agile team to deliver mid-fidelity wireframes and interactive prototypes for a web application and mobile app, translating SaaS product requirements into intuitive, user-centered design solutions.",
+    desc: "UX/UI Designer collaborating within an Agile team to deliver mid-fidelity wireframes and interactive prototypes for a web application and mobile app, translating SaaS product requirements into intuitive, user-centered design solutions.",
     skills: "EdTech · Product Design · UX/UI · SaaS",
     stat: null,
     statLabel: null,
