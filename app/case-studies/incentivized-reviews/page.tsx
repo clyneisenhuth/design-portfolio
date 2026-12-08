@@ -146,7 +146,7 @@ export default function IncentivizedReviewsCaseStudy() {
             </p>
             <div className="flex flex-wrap gap-6 pt-6 border-t border-border">
               {[
-                { label: "Role", value: "Product Strategist" },
+                { label: "Role", value: "UX Strategist" },
                 { label: "Company", value: "American Eagle Outfitters" },
                 { label: "Scope", value: "15M+ Loyalty Members" },
                 { label: "Tools", value: "Miro · Figma" },
@@ -177,7 +177,7 @@ export default function IncentivizedReviewsCaseStudy() {
               Product pages across the AE and Aerie catalog were under-reviewed. Sparse coverage meant customers had limited peer input when making purchase decisions, and merchandising teams were flying blind on qualitative product feedback.
             </p>
             <p className="font-sans text-base text-muted leading-relaxed">
-              Both problems pointed to the same root cause: customers had no clear reason to come back and write a review after purchase. I partnered with a fellow Product Strategist on a cross-functional initiative to introduce <span className="font-extrabold text-purple">loyalty-based review incentives</span>, using the AE + Aerie Real Rewards program's 15M+ members as the addressable audience, growing participation at scale without sacrificing the authenticity that makes review content worth reading.
+              Both problems pointed to the same root cause: customers had no clear reason to come back and write a review after purchase. I partnered with a fellow strategist on a cross-functional initiative to introduce <span className="font-extrabold text-purple">loyalty-based review incentives</span>, using the AE + Aerie Real Rewards program's 15M+ members as the addressable audience, growing participation at scale without sacrificing the authenticity that makes review content worth reading.
             </p>
           </div>
         </motion.div>
